@@ -1,83 +1,155 @@
-<h1 align="center">Hi, I'm Youssef Tarek 👋</h1>
 
-<h3 align="center">Backend Developer | PHP & Laravel</h3>
 
-<p align="center">
-  Passionate about building scalable web applications,
-  RESTful APIs, and efficient backend systems.
+<div align="center">
+
+<h1>
+  <span style="color:#7C3AED;">Youssef</span>
+  Tarek 👋
+</h1>
+
+<h3>💻 Backend Developer | PHP & Laravel</h3>
+
+<p>
+  Building Scalable Web Applications & RESTful APIs
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+<p>
+  <a href="https://github.com/YoussefTarek-1">
+    <img src="https://komarev.com/ghpvc/?username=yosseifkhaled24&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
+  </a>
+</p>
+
+</div>
+
 ---
+
 
 ## 👨‍💻 About Me
 
-- 💻 Backend Developer focused on PHP & Laravel.
-- 🚀 Building RESTful APIs and database-driven applications.
-- 🗄️ Experienced with MySQL and database design.
-- 🌱 Currently improving my Backend Engineering skills.
-- 🤝 Interested in collaborating on real-world projects.
+```yaml
+Name: Youssef Tarek
+Role: Backend Developer
+Primary Focus: PHP & Laravel
+Database: MySQL
+Architecture: RESTful APIs
+Location: Egypt
+```
+
+- 💻 Backend Developer passionate about building web applications.
+- 🚀 Focused on developing RESTful APIs using Laravel.
+- 🗄️ Interested in database design and optimization.
+- 🔐 Working with authentication and API security.
+- 🌱 Continuously learning and improving my engineering skills.
+- 🤝 Open to collaboration and real-world development projects.
 
 ---
 
+## ⚡ Technical Skills
 
-## 🛠️ Skills & Technologies
+### 🔹 Backend Development
 
-### Backend Development
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
-![Sanctum](https://img.shields.io/badge/Laravel%20Sanctum-FF2D20?style=for-the-badge)
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
+</p>
 
-### Frontend Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/RESTful_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel_Sanctum-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-### Programming & Tools
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### 🔹 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
+</p>
+
+### 🔹 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python" />
+</p>
+
+### 🔹 Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🏥 Clinic Management System
-A web-based clinic management system for managing doctors, services, appointments, and patient reviews.
 
-**Tech Stack:** PHP · Laravel · MySQL · REST API
+A web-based clinic management platform designed to manage doctors, services, appointments, patient reviews, and administrative operations.
+
+**Technologies:** PHP · Laravel · MySQL · REST APIs
+
+<a href="https://github.com/yosseifkhaled24/clinic-system-full">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ### 🎓 Academic Track Recommendation Platform
-An academic platform designed to evaluate students' skills and recommend suitable academic tracks.
 
-**Tech Stack:** Laravel 12 · PHP · MySQL · Laravel Sanctum
+An academic platform designed to evaluate students' skills and interests and recommend suitable academic tracks.
+
+**Technologies:** Laravel 12 · PHP · MySQL · Laravel Sanctum
+
+<a href="https://github.com/yosseifkhaled24/academic-track-backend">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ### 🛍️ E-commerce Website
-An online shopping website with product browsing and e-commerce functionality.
 
-**Tech Stack:** HTML · CSS · JavaScript
+An online shopping website focused on product presentation and e-commerce functionality.
+
+**Technologies:** HTML · CSS · JavaScript
+
+<a href="https://github.com/yosseifkhaled24/ecommerce-website">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-<h2 align="center">🤝 Connect With Me</h2>
+## 📊 GitHub Statistics
 
-<p align="center">
-  <a href="www.linkedin.com/in/yousef-tarek-727974348">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  </a>
-  <a href="mailto:yousefref3at36@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>Always Learning • Always Building • Always Improving 🚀</i>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yosseifkhaled24&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yosseifkhaled24&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=yosseifkhaled24&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="www.linkedin.com/in/yousef-tarek-727974348">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:yousefref3at36@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💜 Always Learning. Always Building. Always Improving.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9D8,50:6C3CE9,100:0D1117&height=110&section=footer" width="100%" />
+
+</div>
