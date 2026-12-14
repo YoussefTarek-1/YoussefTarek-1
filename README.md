@@ -138,7 +138,7 @@ An online shopping website focused on product presentation and e-commerce functi
 
 <div align="center">
 
-<a href="www.linkedin.com/in/yousef-tarek-727974348">
+<a href="https://www.linkedin.com/in/yousef-tarek-727974348/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
